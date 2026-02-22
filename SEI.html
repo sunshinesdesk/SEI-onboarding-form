@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Station-E-Imagination - Onboarding Requirements</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fffbd7;
+      color: #333;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      color: #827c49;
+    }
+
+    section {
+      background: #fff27a;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+    }
+
+    label {
+      display: block;
+      margin: 8px 0;
+    }
+
+    input[type="text"],
+    input[type="url"],
+    input[type="file"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+
+    textarea {
+      min-height: 80px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #827c49;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .submit-btn {
+      background: #827c49;
+      color: #fff;
+      padding: 14px 30px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+footer {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.footer-left a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.footer-left a:hover {
+  text-decoration: underline;
+}
+
+.footer-right {
+  font-size: 13px;
+}
+
+.small-note {
+  opacity: 0.8;
+}
+
+    /* Progress Bar */
+    .progress-wrapper {
+      margin: 25px 0;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 14px;
+      background: #d4cb7a;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: #827c49;
+      transition: width 0.3s ease;
+    }
+
+    .progress-text {
+      margin-top: 6px;
+      font-size: 13px;
+      text-align: right;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🌞 Station-E-Imagination – Onboarding Requirements</h1>
+
+<p>
+To ensure a structured and efficient start to Month 1, we request you to kindly share the following materials and details.
+These foundational assets help us initiate planning, content structuring, and execution smoothly.
+A detailed onboarding meeting will be scheduled separately for deeper alignment.
+</p>
+
+<!-- Progress -->
+<div class="progress-wrapper">
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <div class="progress-text" id="progressText">0% completed</div>
+</div>
+
+<form name="station-e-imagination-onboarding"
+      method="POST"
+      data-netlify="true"
+      enctype="multipart/form-data">
+
+<input type="hidden" name="form-name" value="station-e-imagination-onboarding" />
+
+<!-- 1. Account Access -->
+<section>
+<h2>1. Account Access</h2>
+<label><input type="checkbox" /> Instagram login credentials</label>
+<textarea placeholder="Notes about account access or syncing"></textarea>
+<label><input type="checkbox" /> Facebook login credentials (only if required)</label>
+<textarea placeholder="Notes about account access or syncing (if any)"></textarea>
+</section>
+
+<!-- 2. Brand Assets -->
+<section>
+<h2>2. Brand Assets</h2>
+<label><input type="checkbox" /> Logo (high-resolution PNG format)</label>
+<label><input type="checkbox" /> Logo with transparent background</label>
+<label><input type="checkbox" /> Alternate logo versions</label>
+<label><input type="checkbox" /> Brand color codes (if finalized)</label>
+<label><input type="checkbox" /> Font files</label>
+<label><input type="checkbox" /> Brand guideline or visual reference document</label>
+<label><input type="checkbox" /> Draft moodboards or internal references</label>
+
+<a class="btn" href="https://drive.google.com/drive/folders/1JD8xwYDLOq55wzCS1f_nUhQVfF02Lvqh?usp=sharing" target="_blank">
+Upload all brand assets to Google Drive
+</a>
+</section>
+
+<!-- 3. Existing Content & Media -->
+<section>
+<h2>3. Existing Content & Media</h2>
+<label><input type="checkbox" /> Product photographs</label>
+<label><input type="checkbox" /> Product videos (raw footage)</label>
+<label><input type="checkbox" /> Shoot content</label>
+<label><input type="checkbox" /> Behind-the-scenes content</label>
+<label><input type="checkbox" /> Packaging visuals</label>
+<label><input type="checkbox" /> Past promotional creatives</label>
+<label><input type="checkbox" /> Founder or team footage</label>
+
+<a class="btn" href="https://drive.google.com/drive/folders/1s7kz1uawY7ed50tCXYqlf40tdI5k4Juj?usp=sharing" target="_blank">
+Upload content & media to Drive
+</a>
+</section>
+
+<!-- 4. Product Information -->
+<section>
+<h2>4. Product Information</h2>
+<label><input type="checkbox" /> Updated product catalogue</label>
+<label><input type="checkbox" /> Product pricing list</label>
+<label><input type="checkbox" /> Best-selling products</label>
+<label><input type="checkbox" /> Month 1 focus products</label>
+<label><input type="checkbox" /> Upcoming launches</label>
+
+<a class="btn" href="https://docs.google.com/document/d/1w1ZRf6OonKQR3FoxPMLoHQtma9tZnkOdObnSscRjyc4/edit?usp=sharing" target="_blank">
+Add product details in Google Doc
+</a>
+</section>
+
+<!-- 5. Design & Creative References -->
+<section>
+<h2>5. Design & Creative References</h2>
+<a class="btn" href="https://docs.google.com/document/d/1JU-4EMzjLr4a-rBvFjcI5VvKJ6Hecm-Sy2_oboWnffY/edit?usp=sharing" target="_blank">
+Add design & reference links
+</a>
+</section>
+
+<!-- 6. Sales & Platform Details -->
+<section>
+<h2>6. Sales & Platform Details</h2>
+<input type="url" placeholder="WhatsApp business details for customer queries (if any) " />
+<input type="url" placeholder="Website or marketplace details (if any)" />
+<textarea placeholder="Order process & payment modes"></textarea>
+</section>
+
+<!-- 7. Operational Contact -->
+<section>
+<h2>7. Operational Contact</h2>
+<input type="text" placeholder="Primary point of contact name" />
+<input type="text" placeholder="Contact number" />
+</section>
+
+<!-- 8. Legal & Sensitivity Notes -->
+<section>
+<h2>8. Legal & Sensitivity Notes</h2>
+<a class="btn" href="https://docs.google.com/document/d/1OlgE2o4N8puAFQQ26nGE6rfNoiROSTx2g_7n613Jfy0/edit?usp=sharing" target="_blank">
+Add legal & compliance notes
+</a>
+</section>
+
+<!-- 9. Additional -->
+<section>
+<h2>9. Additional (Helpful, If Available)</h2>
+<a class="btn" href="https://docs.google.com/document/d/14elCSDHePyTYir_mvE23Wxu8smk5zVGNV8MNe2vmd3o/edit?usp=sharing" target="_blank">
+Add additional helpful information
+</a>
+</section>
+
+     <div class="contact">
+      <span>💌 sunshinesocialdesk@gmail.com </span> </br>
+      <span>📞 +91 7908741766 </span>
+    </div>
+    </br>
+
+    <div class="note">
+After completing this checklist, please download this document in pdf format and share it with us via email, while letting us know the progress you have made so that we aware of things we have/still need to work on or for any queries 💛
+    </div>
+</br>
+
+<button type="submit" class="submit-btn">Submit Onboarding Details</button>
+<button type="button" class="btn" onclick="window.print()">Download as PDF</button>
+
+</form>
+
+<p style="margin-top:20px;font-size:12px;">
+All information collected through this form is used solely for internal audit purposes by SSD and is subject to verbal confirmation from Station-E-Imagination.
+</p>
+
+<script>
+  const inputs = document.querySelectorAll("input, textarea");
+  const progressFill = document.getElementById("progressFill");
+  const progressText = document.getElementById("progressText");
+
+  function updateProgress() {
+    let filled = 0;
+    inputs.forEach(i => {
+      if ((i.type === "checkbox" && i.checked) || (i.value && i.type !== "checkbox")) {
+        filled++;
+      }
+    });
+
+    const percent = Math.round((filled / inputs.length) * 100);
+    progressFill.style.width = percent + "%";
+    progressText.textContent = percent + "% completed";
+  }
+
+  inputs.forEach(i => i.addEventListener("change", updateProgress));
+</script>
+
+<footer>
+  <div class="footer-left">
+    <a href="https://docs.google.com/document/d/1DTKCutR5yNTFJe2hqlFFIPTAcFQyU2d5KC8pdqut9p8/edit?usp=sharing" target="_blank">Privacy Policy</a>
+  </div>
+
+  <div class="footer-right">
+    <span class="small-note">Curated with intent, care and structure 🧡</span>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
